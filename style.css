@@ -1046,4 +1046,58 @@ body{
     transform:scale(1.05);
 
 }
-	
+
+/* ==========================================
+   MOBILE LAYOUT
+========================================== */
+
+@media (max-width: 768px) {
+
+    .book {
+        display: block;
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    .spine {
+        display: none;
+    }
+
+    .left-page,
+    .right-page,
+    .full-page {
+        width: 100%;
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .page {
+        border-radius: 15px;
+        padding: 25px;
+    }
+
+    .page img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+    }
+
+    .cover-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .cover-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .cover-content h3 {
+        font-size: 2rem;
+    }
+
+    .story-lines,
+    .love-list,
+    .dream-list,
+    .letter {
+        font-size: 1rem;
+    }
+}
